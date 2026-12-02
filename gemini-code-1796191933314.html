@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syed Mohsin | DevOps Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#hero" class="logo">syed<span>@devops</span>:~$</a>
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="badge">Available for DevOps & Cloud Roles</p>
+        <h1>Hi, I'm <span>Syed Mohsin</span></h1>
+        <h2>DevOps Engineer &bull; CS Graduate 2025</h2>
+        <p class="summary">
+          Recent Computer Science graduate (2025) specializing in DevOps practices and cloud infrastructure. 
+          Proficient in designing CI/CD pipelines, containerizing applications with Docker and Kubernetes, 
+          and managing AWS environments. Eager to leverage strong scripting skills (Python, Bash) to drive 
+          automation, system reliability, and scalable deployments.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="https://github.com/syedmohsin09" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub Profile</a>
+          <a href="https://linkedin.com/in/syed-mohsin-2a871a355" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+        </div>
+      </div>
+
+      <!-- Interactive Terminal Card -->
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title">bash — syed@aws-ec2:~</span>
+        </div>
+        <div class="terminal-body" id="terminal-output">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="output">syed-mohsin (DevOps Engineer | Hyderabad, Telangana)</p>
+          <p><span class="prompt">$</span> cat stack.txt</p>
+          <p class="output">Linux | AWS (EC2, S3) | Docker | Kubernetes | Jenkins | Python | Bash</p>
+          <p><span class="prompt">$</span> ./check_pipeline_status.sh</p>
+          <p class="output success">[OK] GitHub Webhook Connected &rarr; Jenkins Build #104 &rarr; Docker Hub &rarr; AWS EC2 Live</p>
+          <p><span class="prompt">$</span> <span class="cursor">_</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Skills & Tools -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Core Skills &amp; Tools</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Operating Systems &amp; Shell</h3>
+          <ul>
+            <li>Linux (Ubuntu)</li>
+            <li>Shell &amp; Bash Scripting</li>
+            <li>SSH &amp; Server Hardening</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Cloud Infrastructure</h3>
+          <ul>
+            <li>AWS EC2 (Compute &amp; Security Groups)</li>
+            <li>AWS S3 (Storage &amp; Static Hosting)</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Containerization &amp; Orchestration</h3>
+          <ul>
+            <li>Docker (Dockerfile, Images, Containers, Docker Hub)</li>
+            <li>Kubernetes (Pods, Deployments, Services)</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>CI/CD &amp; Version Control</h3>
+          <ul>
+            <li>Jenkins (Declarative Pipelines, CI/CD)</li>
+            <li>Git &amp; GitHub Workflows</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Programming &amp; Automation</h3>
+          <ul>
+            <li>Python Scripting</li>
+            <li>Bash Automation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Project -->
+  <section id="projects" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">Featured Project</h2>
+      <div class="project-card">
+        <div class="project-header">
+          <div>
+            <h3>Portfolio Website Deployment @ DevOps</h3>
+            <span class="project-year">2026</span>
+          </div>
+          <a href="https://github.com/syedmohsin09/DevOps-Projects" target="_blank" rel="noopener noreferrer" class="btn btn-sm">
+            View Repository &nearr;
+          </a>
+        </div>
+        <p class="project-desc">
+          Built and deployed a personal portfolio website using modern DevOps practices with a fully automated CI/CD pipeline from code commit to cloud hosting.
+        </p>
+        <ul class="project-highlights">
+          <li>Created a <strong>Jenkins pipeline</strong> integrated with GitHub webhooks to automate build and deployment whenever code changes are pushed.</li>
+          <li>Containerized the web application using <strong>Docker</strong> to guarantee consistent runtime environments across local and cloud setups.</li>
+          <li>Configured an <strong>AWS EC2 Linux server</strong> to host Docker containers with secure SSH access and strict security group rules.</li>
+          <li>Implemented structured <strong>Git &amp; GitHub</strong> version control workflows and documented architecture, setup, and troubleshooting steps.</li>
+        </ul>
+        <div class="tech-tags">
+          <span>Linux</span>
+          <span>Docker</span>
+          <span>Jenkins CI/CD</span>
+          <span>AWS EC2</span>
+          <span>Git &amp; GitHub</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive CI/CD Pipeline Simulation -->
+  <section id="workflow" class="section">
+    <div class="container">
+      <h2 class="section-title">DevOps CI/CD Architecture Workflow</h2>
+      <p class="section-subtitle">Click <strong>Simulate Pipeline Run</strong> to trace how code changes travel from GitHub to AWS EC2.</p>
+
+      <div class="pipeline-container">
+        <div class="pipeline-steps" id="pipeline-steps">
+          <div class="step" data-step="1">
+            <div class="step-icon">1</div>
+            <h4>Git Push</h4>
+            <p>Developer commits code to GitHub repository</p>
+          </div>
+          <div class="arrow">&rarr;</div>
+          <div class="step" data-step="2">
+            <div class="step-icon">2</div>
+            <h4>Jenkins CI</h4>
+            <p>Webhook triggers Jenkins declarative pipeline</p>
+          </div>
+          <div class="arrow">&rarr;</div>
+          <div class="step" data-step="3">
+            <div class="step-icon">3</div>
+            <h4>Docker Build</h4>
+            <p>Builds Docker image &amp; pushes to Docker Hub</p>
+          </div>
+          <div class="arrow">&rarr;</div>
+          <div class="step" data-step="4">
+            <div class="step-icon">4</div>
+            <h4>AWS EC2 Deploy</h4>
+            <p>Pulls latest image &amp; restarts container on EC2</p>
+          </div>
+        </div>
+
+        <div class="pipeline-controls">
+          <button id="run-pipeline-btn" class="btn btn-primary">Simulate Pipeline Run</button>
+          <p id="pipeline-log" class="pipeline-log">Status: Idle — Ready to trigger build.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-year">2025</span>
+          <h3>B.E. - Computer Science &amp; Engineering</h3>
+          <p>Shadan College of Engineering &amp; Technology, Hyderabad</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">2021</span>
+          <h3>Intermediate (MPC)</h3>
+          <p>Narayana Junior College, Hyderabad</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">2019</span>
+          <h3>Secondary School Certificate (SSC)</h3>
+          <p>Jubilee Star High School, Hyderabad</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container contact-box">
+      <h2 class="section-title">Get In Touch</h2>
+      <p>Looking for a DevOps Engineer or Cloud Associate? Let's connect.</p>
+      <div class="contact-grid">
+        <a href="mailto:syedmohsin9731@gmail.com" class="contact-card">
+          <strong>Email</strong>
+          <span>syedmohsin9731@gmail.com</span>
+        </a>
+        <a href="tel:+919391638559" class="contact-card">
+          <strong>Phone</strong>
+          <span>+91 939-163-8559</span>
+        </a>
+        <a href="https://linkedin.com/in/syed-mohsin-2a871a355" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <strong>LinkedIn</strong>
+          <span>linkedin.com/in/syed-mohsin-2a871a355</span>
+        </a>
+        <a href="https://github.com/syedmohsin09" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <strong>GitHub</strong>
+          <span>github.com/syedmohsin09</span>
+        </a>
+      </div>
+      <p class="location-tag">Location: Hyderabad, Telangana, India</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Syed Mohsin. Containerized with Docker &amp; Deployed via Jenkins CI/CD.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
